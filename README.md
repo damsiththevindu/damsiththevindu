@@ -35,25 +35,49 @@ I'm passionate about software development, programming, and creating useful digi
 
 ---
 
+
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages
+### 💻 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,php,js,html,css" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,php,js" />
 </p>
 
-### Frameworks & Technologies
+### 🌐 Web Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=tailwind,maven,mysql" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind" />
 </p>
 
-### Development Tools
+### ⚙️ Frameworks & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,figma" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Jakarta%20EE-Platform-ED1C24?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Java%20Servlets-Web%20Technology-5382A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JSP-Java%20Server%20Pages-5382A1?style=for-the-badge" />
 </p>
+
+### 🗄️ Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### 🔧 Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,figma" />
+</p>
+
+### 🖥️ Servers & Build Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/GlassFish-Server-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NetBeans-IDE-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white" />
+</p>
+
 
 ---
 
@@ -89,17 +113,18 @@ One of my public GitHub repositories.
 
 ---
 
-## 🐍 Contribution Graph
+<h2 align="left">Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ</h2>
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/damsiththevindu/damsiththevindu/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-
+    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="#M3k-A Contribution Snake"/>
 </div>
+
 
 ---
 
+
 ## 🤝 Connect With Me
+
 
 <div align="center">
 
@@ -107,9 +132,14 @@ One of my public GitHub repositories.
 
 [![Instagram](https://img.shields.io/badge/Instagram-damsith__thevindu01-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/damsith_thevindu01/)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damsith-willarachchi-b0a93a380/)
+
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:damsith.willarachchi@gmail.com)
+
 [![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fluxsoftwaresolutions.gamer.gd/)
 
 </div>
+
 
 ---
 
