@@ -62,17 +62,14 @@ I'm passionate about software development, programming, and creating useful digi
 ### 🛒 Skill-Shop
 E-commerce / Multivendor project built using PHP and Tailwind CSS.
 
-[View Repository](https://github.com/damsiththevindu/Skill--Shop)
 
 ### 🌐 Campus Recording Preview Website
 A web-based project available in my public repositories.
 
-[View Repository](https://github.com/damsiththevindu/campus-recoring-preview-website)
 
 ### ⚡ KaizerX
 One of my public GitHub repositories.
 
-[View Repository](https://github.com/damsiththevindu/KaizerX)
 
 ---
 
